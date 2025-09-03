@@ -1,0 +1,13 @@
+# Build outputs
+bin/
+obj/
+
+# IDE
+.vscode/
+**/.vs/
+
+# Launch profiles
+launchSettings.json
+
+# MacOS
+.DS_Store
